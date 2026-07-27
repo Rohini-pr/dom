@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting Eligibility</title>
+    <!-- Bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <h1 class="text-center mt-5 text-primary">Voting Eligibility</h1>
+    <div class="row">
+        <div class="col-lg-3"></div>
+        <div class="col-lg-6">
+            <form class="d-flex border p-2 rounded mt-5">
+                <input id="age" type="text" class="form-control" placeholder="Enter your age">
+                <input onclick="checkEligibility()" class="btn btn-primary ms-5" type="button" value="Check">
+            </form>
+            <div id="display" class="fw-bolder"></div>
+        </div>
+        <div class="col-lg-3"></div>
+    </div>
+</body>
+    <script>
+        const checkEligibility=()=>{
+            //console.log(age.value);
+            if(age.value){
+                if(age.value>=18){
+                    //alert("Eligible for voting")
+                    display.innerHTML = "Eligible for voting"
+                    display.style.color = "green"
+                }else{
+                    //alert("Not Eligible for voting")
+                    display.innerHTML = "Not Eligible for voting"
+                    display.style.color = "red"
+                }
+            }else{
+                alert("Please enter your age")
+            }
+            
+            
+        }
+    </script>
+</html>

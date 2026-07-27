@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <!-- Bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="text-center m-5 border p-5 rounded">
+        <h1 id="head">DOM</h1>
+        <button onclick="changeHeading()" class="btn btn-primary mt-2">Change Heading</button>
+    </div>
+    <!-- internal script -->
+    <script>
+        const changeHeading=()=>{
+            document.getElementById('head').innerHTML = "Document Object Model"
+            //document.getElementById('head').style.color = "red"
+            head.style.color = "red"
+            alert("Heading changed!!!")
+        }
+    </script>
+</body>
+</html>
